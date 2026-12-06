@@ -18,7 +18,9 @@ def create_account(name, opening_balance=0):
     }
     if opening_balance != 0:
         # TODO: apply opening balance and record transaction
-        raise NotImplementedError("TODO: apply opening_balance")
+        acct["balance"] = opening_balance
+        acct["transactions"].append(("opening_balance", opening_balance))   
+        # raise NotImplementedError("TODO: apply opening_balance")
     return acct
 
 def deposit(account, amount):
